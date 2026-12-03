@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.cutout606.twa",
+    "sha256_cert_fingerprints": [
+      "42:13:86:0F:DE:F9:07:13:61:BE:BB:4D:70:5F:51:76:2A:12:5E:3E:2A:23:28:4B:52:06:7F:9B:DF:A0:3E:86"
+    ]
+  }
+}]
